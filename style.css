@@ -1,0 +1,30 @@
+body{
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 20px;
+}
+
+.dark-mode{
+    background-color: #121212;
+    color: white;
+}
+
+button{
+    padding: 10px;
+    margin: 5px;
+    cursor: pointer;
+}
+
+input{
+    padding: 10px;
+    width: 250px;
+}
+
+#error{
+    color: red;
+}
+
+#about{
+    display: none;
+    margin: 20px;
+}

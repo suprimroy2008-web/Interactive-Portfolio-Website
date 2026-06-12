@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>My Portfolio</h1>
+
+    <!-- Dark Mode Button -->
+    <button id="themeBtn">🌙 Dark Mode</button>
+
+    <!-- About Section -->
+    <button id="showBtn">Show/Hide About Me</button>
+
+    <div id="about" style="display:none;">
+        <p>Hello! I am a web developer and this is my portfolio website.</p>
+    </div>
+
+    <!-- Image Slider -->
+    <h2>My Gallery</h2>
+
+    <img id="slider" src="images/img1.jpg" width="300">
+
+    <br><br>
+
+    <button onclick="prevImage()">Previous</button>
+    <button onclick="nextImage()">Next</button>
+
+    <!-- Contact Form -->
+    <h2>Contact Me</h2>
+
+    <form id="contactForm">
+        <input type="text" id="name" placeholder="Name">
+        <br><br>
+
+        <input type="email" id="email" placeholder="Email">
+        <br><br>
+
+        <button type="submit">Submit</button>
+    </form>
+
+    <p id="error"></p>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
